@@ -146,6 +146,8 @@ int mapidle(pid_t pid, unsigned long long mapstart, unsigned long long mapend,
         pfn = pfn & PFN_MASK;
         if (pfn == 0) continue;
 
+        //Check for swap flag first
+
         // locate idle map byte
         idlemapp = (pfn / 64) * BITMAP_CHUNK_SIZE;
         if (lseek(idlefd, idlemapp, SEEK_SET) < 0) {

@@ -147,8 +147,7 @@ activating some new kernel code added in Linux 4.3 that you may have never
 executed before. As is the case for any such code, there is the risk of
 undiscovered kernel panics (I have no specific reason to worry, just being
 paranoid). Test in a lab environment for your kernel versions, and consider
-this experimental: use at your own risk.
-
+this experimental: use at your own risks.
 
 
 ## Perf
